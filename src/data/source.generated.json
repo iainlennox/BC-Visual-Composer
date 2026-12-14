@@ -1,7 +1,7 @@
 {
  "repo": "https://github.com/microsoft/BCApps",
- "commit": "72d72243b28cc5f7a6bab545da4292ad779eb901",
- "generated": "2026-12-10",
+ "commit": "79667794b021ed44710a051880e86f990218e40f",
+ "generated": "2026-12-14",
  "objects": {
   "BankAccPostingGroup": {
    "path": "src/Layers/W1/BaseApp/Bank/BankAccount/BankAccountPostingGroup.Table.al",
